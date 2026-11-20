@@ -16,7 +16,7 @@ Desinstalar ONTAP tools for VMware vSphere elimina los datos del appliance, así
 .Pasos
 . Quita o mueve todas las máquinas virtuales desde las herramientas de ONTAP para almacenes de datos gestionados de VMware vSphere.
 +
-** Para eliminar las máquinas virtuales, consulte https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vsphere-virtual-machine-administration-guide-8-0/managing-virtual-machinesvsphere-vm-admin/adding-and-removing-virtual-machinesvsphere-vm-admin.html#GUID-376174FE-F936-4BE4-B8C2-48EED42F110B-en["Elimine y vuelva a registrar máquinas virtuales y plantillas de máquinas virtuales"]
+** Para eliminar las máquinas virtuales, consulta https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-virtual-machine-administration/managing-virtual-machines/adding-and-removing-virtual-machines.html["Elimine y vuelva a registrar máquinas virtuales y plantillas de máquinas virtuales"]
 ** Para trasladarlas a un almacén de datos no gestionado, consulta https://techdocs.broadcom.com/["Documentación técnica de Broadcom"] para migrar máquinas virtuales con Storage vMotion
 
 
